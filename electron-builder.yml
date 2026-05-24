@@ -1,0 +1,30 @@
+appId: com.clipboard-history.app
+productName: 剪贴板历史
+icon: resources/icon.png
+directories:
+  buildResources: resources
+  output: dist
+files:
+  - out/**/*
+  - "!node_modules/**/*"
+  - node_modules/sql.js/**/*
+extraResources:
+  - from: node_modules/sql.js/dist/sql-wasm.wasm
+    to: ./sql-wasm.wasm
+  - from: resources/icon.png
+    to: ./icon.png
+asar: true
+win:
+  target:
+    - nsis
+    - zip
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: 剪贴板历史
+portable:
+  artifactName: 剪贴板历史.exe
+electronDownload:
+  mirror: https://npmmirror.com/mirrors/electron/

@@ -1,0 +1,31 @@
+{
+  "name": "clipboard-history",
+  "version": "1.0.0",
+  "description": "Windows 历史剪贴板管理器",
+  "main": "./out/main/main.js",
+  "scripts": {
+    "dev": ".\\start-dev.bat",
+    "build": "set ELECTRON_RUN_AS_NODE= && electron-vite build",
+    "preview": "electron-vite preview",
+    "dist": "electron-builder"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "sql.js": "^1.14.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.0",
+    "@types/react": "^19.2.15",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.2",
+    "electron": "^33.4.0",
+    "electron-builder": "^26.8.1",
+    "electron-vite": "^5.0.0",
+    "tailwindcss": "^4.3.0",
+    "typescript": "^6.0.3",
+    "vite": "^8.0.14"
+  }
+}
